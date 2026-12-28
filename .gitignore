@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[oc]
+build/
+dist/
+*.egg-info
+.venv/
+
+# Secrets and OS files
+.env
+.DS_Store
+
+# Data and vector stores: only small samples are committed
+data/*
+!data/README.md
+!data/sample/
+chroma_db/
+*.faiss
+*.sqlite3
+
+# Tool output
+.coverage
+htmlcov/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
