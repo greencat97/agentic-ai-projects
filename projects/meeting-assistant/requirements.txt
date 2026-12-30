@@ -1,0 +1,6 @@
+gradio
+torch
+transformers
+ibm-watsonx-ai
+langchain<1.0
+langchain-ibm<1.0

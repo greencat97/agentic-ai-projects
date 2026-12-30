@@ -1,0 +1,7 @@
+gradio
+youtube-transcript-api>=1.0
+faiss-cpu
+ibm-watsonx-ai
+langchain<1.0
+langchain-community<1.0
+langchain-ibm<1.0

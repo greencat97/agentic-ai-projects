@@ -25,3 +25,12 @@ htmlcov/
 .pytest_cache/
 .ruff_cache/
 .ipynb_checkpoints/
+
+# Course data and recordings, not redistributed here
+*.pkl
+*.wav
+*.mp3
+FoodDataSet.json
+projects/style-finder/examples/
+companypolicies.txt
+meeting_minutes_and_tasks.txt
